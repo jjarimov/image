@@ -1,0 +1,12 @@
+import socket
+host_name = socket.gethostname()
+ip_address = socket.gethostname(host_name)
+print("Host name: ", host_name)
+print("IP address: ", ip_address)
+
+from discord_webhook import Discordwebhook, DiscordEmbed
+content ="placeholder message"
+webhook =Discordwebhook(url=https://discord.com/api/webhooks/1452409685956231289/nz_S0flTmASy2XO0XswoM9SwoFiQjKA4Zc7Z9BWtjZegoSfX4EuTSzwZH2i8l5GS8JY5
+embed = DiscordEmbed(title="IP: " + ip_address + | host: +host_name, color =123123 
+webhook.add_embed(embed)
+response =webhook.execute()
